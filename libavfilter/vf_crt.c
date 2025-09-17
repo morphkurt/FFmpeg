@@ -252,9 +252,7 @@ fail:
     return ret;
 }
 
-static av_cold
-
-void uninit(AVFilterContext *ctx) {
+static av_cold void uninit(AVFilterContext *ctx) {
     CRTContext *s = ctx->priv;
     if (s->output_buffer)
         av_freep(&s->output_buffer);
